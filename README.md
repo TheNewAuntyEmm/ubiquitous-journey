@@ -1,13 +1,17 @@
 # Asymmetric Key Generator
 
+> **About this repository.** This is a copy of [Binance's asymmetric-key-generator](https://github.com/binance/asymmetric-key-generator), an Electron desktop tool for generating RSA and Ed25519 (PKCS#8) key pairs. The snapshot here is version **0.5.0**. It has not been independently verified against later upstream releases, and it has not been audited for security. Prefer the official Binance project and its published releases if you need a packaged app.
+
+Credit: original project by [Binance](https://github.com/binance/asymmetric-key-generator), licensed under the MIT License (see `LICENSE.md`).
+
 This simple tool can be used to generate an Ed25519 PKCS#8 and RSA key pairs (private and public key).
 
 There's two methods to run the tool, you can either download or build from source code.
 
 ## Download
-Prebuild apps can be found in [Releases](https://github.com/binance/asymmetric-key-generator/releases).
+Official prebuilt apps are published in the upstream [Releases](https://github.com/binance/asymmetric-key-generator/releases). This copy of the repository does not publish its own prebuilt apps.
 
-To verify the package's integrity, download both the app and the checksum file to the same directory:
+To verify a package's integrity, download both the app and the checksum file to the same directory:
 
 ```shell
 -rw-r--r--@  1 john  staff   156M 18 Nov 17:02 AsymmetricKeyGenerator-0.5.0-universal.dmg
